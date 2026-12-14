@@ -1,9 +1,6 @@
 ENGLISH BELOW!
 
-# =======
 # Dutch
-# =======
-
 # Inventarislijst Excel naar Word
 
 Een kleine Windows-applicatie waarmee je inventarisgegevens uit een Excelbestand (`.xlsx`) omzet naar een overzichtelijk Word-document (`.docx`). De applicatie heeft een wizard met drie stappen en is geschikt voor inventaris- en metadatabeschrijvingen.
@@ -125,10 +122,7 @@ De functies `configure_styles()` en `export_to_word()` houden de documentopmaak 
 - Er wordt geen automatische inhoudsopgave gemaakt.
 - Controleer het gegenereerde Word-document voordat je het verder verspreidt of publiceert.
 
-# =======
 # ENGLISH
-# =======
-
 # Excel Inventory List to Word
 
 A small Windows application that converts inventory data from an Excel file (`.xlsx`) into a well-structured Word document (`.docx`). The application features a three-step wizard and is suitable for inventory records and metadata descriptions.
